@@ -1,6 +1,12 @@
 # 💫 About Me:
 - Main language: Scala (3)
-- AI usage: Only to summarize documentation / Never generate code with AI
+- I will use AI for:
+   - Documentation summarization
+   - Simple things (eg. scripts) in languages like Python, JS, CSS
+   - Boilerplate code sometimes
+- I will not use AI for:
+   - Vibe coding an entire application
+   - Revising old code
 
 
 <!--# 🚀 Projects:
